@@ -1,0 +1,24 @@
+# Large raw datasets & virtual environment
+archive.zip
+archive/
+.venv/
+venv/
+env/
+
+# Generated runtime outputs & backups
+outputs/
+backups/
+models/saved_model/test_m.keras
+
+# Python caches & logs
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.log
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

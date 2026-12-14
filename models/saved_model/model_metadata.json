@@ -1,0 +1,19 @@
+{
+  "model_name": "RESTORE_AI_ResidualAutoencoder",
+  "architecture": "CNN Convolutional Autoencoder with U-Net Skip Connections",
+  "total_parameters": 2197315,
+  "input_dimensions": [
+    128,
+    128,
+    3
+  ],
+  "optimizer": "Adam (initial_lr=0.001, ReduceLROnPlateau)",
+  "loss_function": "Hybrid L1 + SSIM Loss (0.7*MAE + 0.3*(1-SSIM))",
+  "epochs_trained": 10,
+  "train_samples": 480,
+  "val_samples": 120,
+  "final_train_loss": 0.07595623284578323,
+  "best_val_loss": 0.07388544082641602,
+  "final_val_loss": 0.07388544082641602,
+  "training_timestamp": "2026-12-04 20:14:51"
+}
